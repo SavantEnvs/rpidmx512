@@ -1,0 +1,9 @@
+project: savantenvs/rpidmx512
+target: fuzz_ddp
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_ddp/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_ddp
+    libfuzzer: true
+    timeout: 10

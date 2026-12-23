@@ -1,0 +1,9 @@
+project: savantenvs/rpidmx512
+target: fuzz_artnet
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_artnet/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_artnet
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,2 @@
+# seeds are raw network packets: keep their bytes (CRLF) as written
+*/testsuite/* -text

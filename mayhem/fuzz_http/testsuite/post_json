@@ -1,0 +1,6 @@
+POST /json/dmxnode HTTP/1.1
+Host: x
+Content-Type: application/json
+Content-Length: 49
+
+{"universe_port_a":2,"direction_port_a":"output"}

@@ -1,0 +1,8 @@
+POST /upload HTTP/1.1
+Host: x
+Content-Type: application/octet-stream
+X-Upload-Size: 16
+X-Upload-Name: firmware.bin
+Content-Length: 4
+
+ABCD

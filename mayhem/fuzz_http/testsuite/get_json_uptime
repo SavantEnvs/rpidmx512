@@ -1,0 +1,4 @@
+GET /json/uptime HTTP/1.1
+Host: x
+If-None-Match: "12"
+
